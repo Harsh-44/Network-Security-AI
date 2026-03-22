@@ -26,7 +26,7 @@ cd backend
 
 python -m venv venv
 venv\Scripts\activate       # Windows
-# OR
+OR
 source venv/bin/activate    # macOS/Linux
 
 
